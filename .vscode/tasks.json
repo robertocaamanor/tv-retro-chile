@@ -1,0 +1,119 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Instalar dependencias TypeORM y PostgreSQL",
+			"type": "shell",
+			"command": "npm install --save @nestjs/typeorm typeorm pg",
+			"group": "build"
+		},
+		{
+			"label": "Crear módulo canal",
+			"type": "shell",
+			"command": "npx nest g module canal",
+			"group": "build"
+		},
+		{
+			"label": "Crear módulo programacion",
+			"type": "shell",
+			"command": "npx nest g module programacion",
+			"group": "build"
+		},
+		{
+			"label": "Crear módulo efemeride",
+			"type": "shell",
+			"command": "npx nest g module efemeride",
+			"group": "build"
+		},
+		{
+			"label": "Crear servicio canal",
+			"type": "shell",
+			"command": "npx nest g service canal",
+			"group": "build"
+		},
+		{
+			"label": "Crear servicio programacion",
+			"type": "shell",
+			"command": "npx nest g service programacion",
+			"group": "build"
+		},
+		{
+			"label": "Crear servicio efemeride",
+			"type": "shell",
+			"command": "npx nest g service efemeride",
+			"group": "build"
+		},
+		{
+			"label": "Crear controlador canal",
+			"type": "shell",
+			"command": "npx nest g controller canal",
+			"group": "build"
+		},
+		{
+			"label": "Crear controlador programacion",
+			"type": "shell",
+			"command": "npx nest g controller programacion",
+			"group": "build"
+		},
+		{
+			"label": "Crear controlador efemeride",
+			"type": "shell",
+			"command": "npx nest g controller efemeride",
+			"group": "build"
+		},
+		{
+			"label": "Generar migración inicial TypeORM",
+			"type": "shell",
+			"command": "npx typeorm migration:generate src/migrations/Init --dataSource ormconfig.ts",
+			"group": "build"
+		},
+		{
+			"label": "Generar migración inicial TypeORM (tvretro)",
+			"type": "shell",
+			"command": "npx typeorm migration:generate src/migrations/Init --dataSource ormconfig.ts",
+			"group": "build"
+		},
+		{
+			"label": "Generar CRUD Canal",
+			"type": "shell",
+			"command": "npx nest g resource canal --no-spec --crud --type rest",
+			"group": "build"
+		},
+		{
+			"label": "Generar CRUD Programacion",
+			"type": "shell",
+			"command": "npx nest g resource programacion --no-spec --crud --type rest",
+			"group": "build"
+		},
+		{
+			"label": "Generar CRUD Efemeride",
+			"type": "shell",
+			"command": "npx nest g resource efemeride --no-spec --crud --type rest",
+			"group": "build"
+		},
+		{
+			"label": "Generar resource canal",
+			"type": "shell",
+			"command": "npx nest g resource canal --no-spec --type rest",
+			"group": "build"
+		},
+		{
+			"label": "Generar resource programacion",
+			"type": "shell",
+			"command": "npx nest g resource programacion --no-spec --type rest",
+			"group": "build"
+		},
+		{
+			"label": "Generar CRUD Canal",
+			"type": "shell",
+			"command": "npx nest g resource canal --no-spec --crud --type rest",
+			"group": "build"
+		},
+		{
+			"label": "Generar CRUD Programacion",
+			"type": "shell",
+			"command": "npx nest g resource programacion --no-spec --crud --type rest",
+			"group": "build"
+		}
+	]
+}

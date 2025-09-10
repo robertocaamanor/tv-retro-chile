@@ -1,0 +1,119 @@
+{
+  "info": {
+    "_postman_id": "tv-retro-chile-collection",
+    "name": "tv-retro-chile API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Canal",
+      "item": [
+        {
+          "name": "Crear canal",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Canal 13\",\n  \"descripcion\": \"Canal histórico chileno\"\n}"
+            },
+            "url": { "raw": "http://localhost:3000/canal", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["canal"] }
+          }
+        },
+        {
+          "name": "Listar canales",
+          "request": { "method": "GET", "url": { "raw": "http://localhost:3000/canal", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["canal"] } }
+        },
+        {
+          "name": "Obtener canal por ID",
+          "request": { "method": "GET", "url": { "raw": "http://localhost:3000/canal/1", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["canal", "1"] } }
+        },
+        {
+          "name": "Actualizar canal",
+          "request": {
+            "method": "PUT",
+            "header": [ { "key": "Content-Type", "value": "application/json" } ],
+            "body": { "mode": "raw", "raw": "{\n  \"nombre\": \"Canal 13 Actualizado\"\n}" },
+            "url": { "raw": "http://localhost:3000/canal/1", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["canal", "1"] }
+          }
+        },
+        {
+          "name": "Eliminar canal",
+          "request": { "method": "DELETE", "url": { "raw": "http://localhost:3000/canal/1", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["canal", "1"] } }
+        }
+      ]
+    },
+    {
+      "name": "Programacion",
+      "item": [
+        {
+          "name": "Crear programacion",
+          "request": {
+            "method": "POST",
+            "header": [ { "key": "Content-Type", "value": "application/json" } ],
+            "body": { "mode": "raw", "raw": "{\n  \"id_canal\": 1,\n  \"dia\": \"Lunes\",\n  \"hora\": \"20:00\",\n  \"nombre\": \"Noticias\",\n  \"descripcion\": \"Noticiero central\"\n}" },
+            "url": { "raw": "http://localhost:3000/programacion", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["programacion"] }
+          }
+        },
+        {
+          "name": "Listar programaciones",
+          "request": { "method": "GET", "url": { "raw": "http://localhost:3000/programacion", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["programacion"] } }
+        },
+        {
+          "name": "Obtener programacion por ID",
+          "request": { "method": "GET", "url": { "raw": "http://localhost:3000/programacion/1", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["programacion", "1"] } }
+        },
+        {
+          "name": "Actualizar programacion",
+          "request": {
+            "method": "PUT",
+            "header": [ { "key": "Content-Type", "value": "application/json" } ],
+            "body": { "mode": "raw", "raw": "{\n  \"nombre\": \"Noticias Actualizadas\"\n}" },
+            "url": { "raw": "http://localhost:3000/programacion/1", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["programacion", "1"] }
+          }
+        },
+        {
+          "name": "Eliminar programacion",
+          "request": { "method": "DELETE", "url": { "raw": "http://localhost:3000/programacion/1", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["programacion", "1"] } }
+        }
+      ]
+    },
+    {
+      "name": "Efemeride",
+      "item": [
+        {
+          "name": "Crear efemeride",
+          "request": {
+            "method": "POST",
+            "header": [ { "key": "Content-Type", "value": "application/json" } ],
+            "body": { "mode": "raw", "raw": "{\n  \"fecha\": \"2025-09-10\",\n  \"titulo\": \"Día especial\",\n  \"descripcion\": \"Descripción efeméride\"\n}" },
+            "url": { "raw": "http://localhost:3000/efemeride", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["efemeride"] }
+          }
+        },
+        {
+          "name": "Listar efemerides",
+          "request": { "method": "GET", "url": { "raw": "http://localhost:3000/efemeride", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["efemeride"] } }
+        },
+        {
+          "name": "Obtener efemeride por ID",
+          "request": { "method": "GET", "url": { "raw": "http://localhost:3000/efemeride/1", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["efemeride", "1"] } }
+        },
+        {
+          "name": "Actualizar efemeride",
+          "request": {
+            "method": "PUT",
+            "header": [ { "key": "Content-Type", "value": "application/json" } ],
+            "body": { "mode": "raw", "raw": "{\n  \"titulo\": \"Día especial actualizado\"\n}" },
+            "url": { "raw": "http://localhost:3000/efemeride/1", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["efemeride", "1"] }
+          }
+        },
+        {
+          "name": "Eliminar efemeride",
+          "request": { "method": "DELETE", "url": { "raw": "http://localhost:3000/efemeride/1", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["efemeride", "1"] } }
+        }
+      ]
+    }
+  ]
+}
